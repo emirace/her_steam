@@ -1,12 +1,13 @@
 import { RiMenu3Fill } from "react-icons/ri";
 import { IoCloseSharp } from "react-icons/io5";
 import { useState } from "react";
-import { Link } from "react-router";
+import { Link, useLocation } from "react-router";
 import IMAGES from "../assets/images";
 
 const navLinks = [
   { name: "HOME", href: "/" },
   { name: "ABOUT US", href: "/#about" },
+  { name: "THE EVOLUTION", href: "/TheEvolution" },
   { name: "JOIN", href: "/#join" },
   { name: "DONATE", href: "/#donate" },
   { name: "CONTACT US", href: "/#contact" },
@@ -14,6 +15,7 @@ const navLinks = [
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const onEvolution = useLocation().pathname === "/TheEvolution";
 
   return (
     <div
@@ -50,7 +52,11 @@ const Navbar = () => {
             <a
               key={index}
               href={link.href}
-              className="text-sm hover:text-primary hover:scale-105 transition h-full"
+              className={`text-sm hover:text-primary hover:scale-105 transition h-full ${
+                onEvolution && link.href === "/TheEvolution"
+                  ? "text-purple-400 border-b-2 border-purple-400 pb-0.5"
+                  : ""
+              }`}
               onClick={() => setIsOpen(false)}
             >
               {link.name}
@@ -66,10 +72,10 @@ const Navbar = () => {
         >
           <div onClick={() => setIsOpen(false)}>
             <a
-              href="#join"
+              href={onEvolution ? "#waitlist" : "#join"}
               className="bg-gradient-to-r from-blue-400 to-purple-400  text-white  px-6 py-2 rounded-full font-medium hover:scale-105 transition"
             >
-              Join the Initiative
+              {onEvolution ? "Join the Waitlist" : "Join the Initiative"}
             </a>
           </div>
         </div>
