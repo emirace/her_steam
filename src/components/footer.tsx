@@ -36,6 +36,11 @@ const Footer = () => {
               </a>
             </li>
             <li>
+              <a href="/TheEvolution" className="text-gray-300 hover:text-white">
+                The Evolution
+              </a>
+            </li>
+            <li>
               <a href="#donate" className="text-gray-300 hover:text-white">
                 Donate
               </a>
