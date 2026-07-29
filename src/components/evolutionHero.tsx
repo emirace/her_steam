@@ -13,13 +13,15 @@ const EvolutionHero = () => {
       {/* Rendered as an eager <img> rather than a CSS background so the browser
           can prioritise it — this is the LCP element. */}
       <img
-        src={IMAGES.image7}
+        src={IMAGES.evolutionHero}
         alt=""
         aria-hidden="true"
         fetchPriority="high"
-        className="absolute inset-0 w-full h-full object-cover object-center"
+        className="absolute inset-0 w-full h-full object-cover object-center brightness-[1.25] contrast-[1.03]"
       />
-      <div className="absolute inset-0 bg-background/85 md:bg-gradient-to-r md:from-[rgba(8,11,51,0.96)] md:via-[rgba(8,11,51,0.88)] md:to-[rgba(8,11,51,0.45)] md:via-45%" />
+      {/* The overlay stays heavy on the left so the headline keeps its contrast,
+          and clears almost entirely on the right so the room reads through. */}
+      <div className="absolute inset-0 bg-background/85 md:bg-gradient-to-r md:from-[rgba(8,11,51,0.96)] md:via-[rgba(8,11,51,0.86)] md:to-[rgba(8,11,51,0.05)] md:via-45%" />
 
       <div className="absolute -left-[10%] top-1/2 -translate-y-1/2 hidden md:block">
         <div className="bg-gradient-to-r from-blue-400 to-purple-400 h-72 w-52 rotate-[30deg] opacity-90 relative z-10" />
