@@ -102,7 +102,10 @@ const Footer = () => {
 
       {/* Copyright */}
       <div className="text-center text-gray-400 text-sm mt-10 border-t border-gray-700 pt-4">
-        © {new Date().getFullYear()} HER STEAM. All rights reserved.
+        <div>© {new Date().getFullYear()} HER STEAM. All rights reserved.</div>
+        <div className="mt-1 text-gray-500">
+          Powered by Vantage Creative Media
+        </div>
       </div>
     </footer>
   );
