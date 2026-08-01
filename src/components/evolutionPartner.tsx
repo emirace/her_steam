@@ -3,7 +3,8 @@ import { useState } from "react";
 const pills = [
   "Host a workshop",
   "Sponsor participants",
-  "Provide mentors",
+  "Be a mentor",
+  "Collaborate",
   "Media partnership",
 ];
 
@@ -21,7 +22,7 @@ const EvolutionPartner = () => {
   const [error, setError] = useState("");
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     setEnquiry({ ...enquiry, [e.target.name]: e.target.value });
     setError("");
@@ -59,7 +60,10 @@ const EvolutionPartner = () => {
   };
 
   return (
-    <section id="partner" className="scroll-mt-24 bg-surface px-6 py-16 md:p-28">
+    <section
+      id="partner"
+      className="scroll-mt-24 bg-surface px-6 py-16 md:p-28"
+    >
       <div className="relative overflow-hidden bg-background rounded-3xl p-8 md:p-[72px] flex flex-col lg:flex-row gap-10 lg:gap-[72px] items-center text-white">
         <div className="w-full lg:w-[55%] relative z-10">
           <h3 className="text-purple-400 text-sm leading-5 uppercase tracking-[.14em]">
