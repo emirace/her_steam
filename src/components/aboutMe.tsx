@@ -11,8 +11,8 @@ const AboutMe = () => {
         <div className=" rounded-full border border-white border-opacity-20 p-8 w-full h-[90vh]">
           <div className="relative rounded-full  overflow-hidden w-full h-full">
             <img
-              src={IMAGES.about}
-              alt="About Me"
+              src={IMAGES.founder}
+              alt="Juliet Ibrahim"
               className="rounded-full h-full w-full object-cover"
             />
           </div>
@@ -41,34 +41,37 @@ const AboutMe = () => {
           About The Founder
         </h3>
         <h2 className="text-2xl lg:text-4xl font-medium mt-8 leading-tight">
-          From the heart of <span className="text-blue-400">Accra</span> to the
-          global stage of <span className="text-purple-500">Nollywood</span> and
-          beyond, Juliet Ibrahim’s journey is nothing short of extraordinary.
+          Juliet Ibrahim is an award-winning actress, filmmaker, author,
+          entrepreneur, humanitarian and creative entrepreneur whose career has
+          inspired millions across Africa and around the world.
         </h2>
         <p className="relative mt-6 leading-relaxed">
-          Her rise from humble beginnings to becoming one of the most celebrated
-          figures in African cinema is a testament to passion, perseverance, and
-          authentic artistry. With over two decades of captivating performances,
-          every role she takes on tells a story of triumph and transformation—a
-          narrative that has inspired millions and redefined the essence of
-          modern stardom.
+          For more than twenty years, she has used storytelling not only to
+          entertain but to spark conversations, challenge perceptions, and
+          champion meaningful social change. Her work extends far beyond the
+          screen, reflecting a lifelong commitment to empowering women,
+          investing in young people, and creating opportunities where they are
+          needed most.
         </p>
         <p className="relative mt-6 leading-relaxed">
-          Juliet’s influence extends far beyond the silver screen. Her
-          commitment to uplifting communities, championing education, and
-          advocating for women’s rights shines as brightly as her on-screen
-          presence.
+          That commitment gave birth to HER STEAM Initiative—a platform
+          dedicated to preparing girls and young women for the future through
+          education, mentorship, leadership development, innovation, and
+          entrepreneurship.
         </p>
 
         <p className="relative mt-6 leading-relaxed">
-          Juliet Ibrahim, a dedicated advocate for women's empowerment, is on a
-          mission to bridge the opportunity gap for young women in West Africa.
-          With a strong commitment to fostering gender equality, she envisions a
-          future where aspiring women thrive in Science, Technology,
-          Engineering, Arts, and Mathematics (STEAM). Through this initiative,
-          she is turning that vision into action—creating pathways for
-          education, mentorship, and innovation that empower the next generation
-          of female leaders.
+          Juliet believes that talent is universal, but opportunity is not.
+          Through strategic partnerships, transformative programs, and community
+          engagement, HER STEAM Initiative is helping bridge that gap by
+          equipping the next generation of female innovators with the skills and
+          confidence to lead in an increasingly technology-driven world.
+        </p>
+
+        <p className="relative mt-6 leading-relaxed">
+          With every initiative, Juliet Ibrahim continues to prove that true
+          success is measured not only by personal achievement but by the lives
+          transformed along the way.
         </p>
 
         <div className="mt-10 flex gap-12">

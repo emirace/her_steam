@@ -3,10 +3,7 @@ import IMAGES from "../assets/images";
 
 const EvolutionAbout = () => {
   return (
-    <section
-      id="about"
-      className="scroll-mt-24 bg-white px-6 py-16 md:p-28"
-    >
+    <section id="about" className="scroll-mt-24 bg-white px-6 py-16 md:p-28">
       <div className="flex flex-col lg:flex-row gap-10 lg:gap-20 items-start">
         <div className="w-full lg:w-[42%] lg:sticky lg:top-[120px]">
           <h3 className="text-purple-500 text-sm leading-5 uppercase tracking-[.14em] mb-5">
@@ -36,7 +33,7 @@ const EvolutionAbout = () => {
             <h4 className="text-[22px] font-semibold mt-5">Our Vision</h4>
             <p className="mt-3 leading-[1.7] opacity-80">
               An Africa where every woman has the skills, confidence and network
-              to lead — in boardrooms, in businesses, in labs and in her
+              to lead in boardrooms, in businesses, in labs and in her
               community.
             </p>
           </div>
@@ -48,7 +45,7 @@ const EvolutionAbout = () => {
             </h4>
             <p className="mt-3 leading-[1.7] text-gray-600">
               To deliver practical, high-quality learning experiences that move
-              women from ambition to action — in leadership, enterprise,
+              women from ambition to action in leadership, enterprise,
               technology and wellbeing.
             </p>
           </div>

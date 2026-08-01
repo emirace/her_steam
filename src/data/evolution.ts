@@ -323,7 +323,7 @@ export type Faq = { q: string; a: string };
 export const FAQS: Faq[] = [
   {
     q: "What exactly is The Evolution Workshop?",
-    a: "It is the year-round learning arm of The Evolution — in-person workshops, masterclasses, certification programmes and virtual sessions covering leadership, entrepreneurship, technology, finance, wellness and personal growth.",
+    a: "It is the year-round learning arm of The Evolution in-person workshops, masterclasses, certification programmes and virtual sessions covering leadership, entrepreneurship, technology, finance, wellness and personal growth.",
   },
   {
     q: "Who can attend?",

@@ -36,7 +36,10 @@ const Footer = () => {
               </a>
             </li>
             <li>
-              <a href="/TheEvolution" className="text-gray-300 hover:text-white">
+              <a
+                href="/TheEvolution"
+                className="text-gray-300 hover:text-white"
+              >
                 The Evolution
               </a>
             </li>
@@ -86,10 +89,10 @@ const Footer = () => {
             <div className="flex  space-x-2">
               <FaPhone className="text-purple-400 mt-1" />
               <div>
-                <div>Canada: +1 (437) 860 7008</div>
+                <div>Canada: +1 (437) 882 2292</div>
                 <div>USA: +1817 381 5340</div>
-                <div>Ghana: +233 267 065 858</div>
-                <div>Nigeria: +234 815 772 9057</div>
+                <div>Ghana: +233 59 118 3445</div>
+                <div>Nigeria: +234 706 394 4890</div>
               </div>
             </div>
             <p className="flex items-center space-x-2">
